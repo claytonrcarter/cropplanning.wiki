@@ -1,6 +1,6 @@
 # Using the Program
 
-To learn about how data is "inherited" or shared between crops, varieties and plantings in the program, see the section titled [Concepts](#Concepts.md).
+To learn about how data is "inherited" or shared between crops, varieties and plantings in the program, see the section titled [Concepts](#concepts).
 
 In order to start using the program, you must do three things after opening the program:
 
