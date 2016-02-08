@@ -1,3 +1,6 @@
+### Warning
+these are out of date and the links are broken
+
 # Crop Planning Software
 http://cropplanning.googlecode.com<br>
 cropplanning@gmail.com<br>
