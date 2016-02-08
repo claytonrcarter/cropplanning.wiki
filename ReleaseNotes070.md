@@ -51,7 +51,7 @@ but do expect some bumps along the way.  **Back up your data files frequently!**
 
 Please follow installation instructions at: [SetupAndInstallation](SetupAndInstallation)
 
-Briefly: 1) Make sure Java 1.6 or greater is installed, 2) Open the archive or disk image, 3) Copy the enclosed files to your hard drive, 4) double click on the  program file (On Mac: CropPlanning, on Windows: CropPlanning.exe)
+Briefly: 1) Make sure Java 1.5 or greater is installed, 2) Open the archive or disk image, 3) Copy the enclosed files to your hard drive, 4) double click on the  program file (On Mac: CropPlanning, on Windows: CropPlanning.exe)
 
 
 ### Using the Program

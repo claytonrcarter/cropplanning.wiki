@@ -11,9 +11,9 @@ Plan for and manage the myriad crops, varieties and plantings required to keep a
 (for MacOS 10.8: [read this](MacGatekeeper))
 
 ### Latest Version
-Version: **0.6.1** <br>
-Released: **Mar 24, 2013** <br>
-[Release Notes](ReleaseNotes061) <br>
+Version: **0.7.0** <br>
+Released: **Feb 8, 2017** <br>
+[Release Notes](ReleaseNotes070) <br>
 [Installation Instructions](SetupAndInstallation) <br>
 
 ## Start Here
