@@ -57,8 +57,8 @@ MOFGA, Fedco Seeds, Northeast SARE
 
 This project is released as free, open source software, which means that the computer source code that makes it work is and will always be available for free. In addition, this project is built upon and couldn't exist without these other free, open source projects:
 
-| HSQLDB | Persist | Glazed Lists | iText | Twinkle | GitX  |
-|:-----------------------------|:------------------------------------------------------|:--------------------------------------------|:------------------------------|:--------------------------------------------------------|
+| HSQLDB | Persist | Glazed Lists | iText | Twinkle | GitX |
+| ------ | ------- | ------------ | ----- | ------- | ---- |
 | DBMS (Database) | ORM (Super easy interface to database) | Super easy and fast list sorting, filtering and more! | PDF creation | Sparkle-style updates for Java! | Great git app for Mac |
 
 ### Important Notice: Beta Software
