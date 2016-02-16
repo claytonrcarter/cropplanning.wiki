@@ -15,7 +15,7 @@ The GH seeding list displays only the transplanted crops that are **scheduled to
 
 The columns displayed are: Scheduled date of seeding, crop name, variety name, actual plants needed, plants to start (actual needed + a fudge factor), flat size, and number of flats needed.  You can also see that not all of the data fields need to be filled in.
 
-[Download Example GH Seeding List](http://cropplanning.googlecode.com/files/CropPlanning%20-%20Example%20GH%20Seeding%20List.pdf)
+[Download Example GH Seeding List](files/CropPlanning%20-%20Example%20GH%20Seeding%20List.pdf)
 
 #### Field Planting and Transplanting List
 
@@ -25,7 +25,7 @@ Columns displayed on **page 1**: scheduled planting date, crop and variety names
 
 **Page 2**: scheduled field transplant date, date this crop was seeded in the GH, ... similar columns from page one, except the last: in row, or between plant, spacing.
 
-[Download Example Field Planting List](http://cropplanning.googlecode.com/files/CropPlanning%20-%20Example%20Field%20Planting%20List.pdf)
+[Download Example Field Planting List](files/CropPlanning%20-%20Example%20Field%20Planting%20List.pdf)
 
 
 # In-Program Examples (Screenshots)
@@ -36,25 +36,25 @@ This first screenshot shows the program displaying a crop plan.  One planting fr
 
 The colored boxes signify that the value displayed therein is **linked to the list of crops in the "CropDB"** (blue) or **automatically calculated from other entered or linked values** (green).
 
-![http://cropplanning.googlecode.com/files/ss-pa2-plan.png](http://cropplanning.googlecode.com/files/ss-pa2-plan.png)
+[[images/ss-pa2-plan.png|alt=screenshot]]
 
 #### Simple Filter
 
 This screenshot shows the same plan as the previous image, except that the program has been set to only display **direct seeded** plantings.  Note how the text underneath the planting list has changed to reflect that contents of the list has changed.  It's telling me that 66 of the 131 plantings I have scheduled are direct seeded and that they comprise 22 beds out of a total of 51.
 
-![http://cropplanning.googlecode.com/files/ss-pa2-plan-justDS.png](http://cropplanning.googlecode.com/files/ss-pa2-plan-justDS.png)
+[[images/ss-pa2-plan-justDS.png|alt=screenshot]]
 
 #### Text Filter
 
 Similar to the last image, this time the program has been set to display only **transplanted entries**, but I have entered some text ("**fenn may**") into the "filter field".  The program is, therefore, only displaying **transplanted** entries that match "**fenn**" (no need to type ALL of "fennel") and have a planting, transplanting or harvest date in **may**.
 
-![http://cropplanning.googlecode.com/files/ss-pa2-plan-justTP-filter.png](http://cropplanning.googlecode.com/files/ss-pa2-plan-justTP-filter.png)
+[[images/ss-pa2-plan-justTP-filter.png|alt=screenshot]]
 
 #### Text Filter and Multiple Selected Entries
 
 This is a view of the list or database of crops.  Information entered here will show up in the crop plans without you having to reenter it.  The list of crops in this image has been limited to only "**brassica** s" and I have selected three of them in the list.  In the details sections at the bottom, the program is displaying **only the info which these selected entries have in common**.  The rest is still there, but it's hidden.  This let's you perform "batch edits": you can make changes to any field here, and they will be saved to all of the selected crops and varieties.  (_So be careful!_)
 
-![http://cropplanning.googlecode.com/files/ss-pa2-cropdb-filter-common.png](http://cropplanning.googlecode.com/files/ss-pa2-cropdb-filter-common.png)
+[[images/ss-pa2-cropdb-filter-common.png|alt=screenshot]]
 
 # Screencasts
 
